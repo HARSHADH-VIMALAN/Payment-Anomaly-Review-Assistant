@@ -1,0 +1,1 @@
+No project licence file was supplied in the reviewed handoff. External distribution permission must be confirmed before public release.

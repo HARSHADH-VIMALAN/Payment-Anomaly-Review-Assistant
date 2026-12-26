@@ -1,0 +1,3 @@
+split,evaluation_block,chronological_block,total_test_events,model_scored_events,eligible_candidates,reviewed_top_n,precision_denominator,correct_reviews_top10,precision_at_10,metric_status,routine_policy_excluded_count,insufficient_history_held_count,evidence_incomplete_count,label_policy_discrepancy_count,selected_revision,parent_revision,selected_weight
+test,EVAL-3,BLOCK-3,35,35,0,0,0,,,not_calculable_no_eligible_queue,35,0,0,0,D18-9d5762f1d846f1f5,35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185,0.002
+test,EVAL-3,OVERALL,35,35,0,0,0,,,not_calculable_no_valid_eligible_queue,35,0,0,0,D18-9d5762f1d846f1f5,35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185,0.002

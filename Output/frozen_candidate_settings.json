@@ -1,0 +1,27 @@
+{
+    "project": "Payment Anomaly Review Assistant",
+    "day": 18,
+    "selected_revision": "D18-9d5762f1d846f1f5",
+    "parent_revision": "35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185",
+    "selected_weight": 0.002,
+    "score_formula": "component_score = neural_score + (selected_weight * linear_score)",
+    "features": [
+        "amount",
+        "prior_account_event_count",
+        "prior_event_count_10m",
+        "prior_median_amount",
+        "amount_to_prior_median_ratio"
+    ],
+    "preprocessing": "Unchanged. Frozen means, standard deviations and medians remain inside the saved model files.",
+    "score_threshold": null,
+    "queue_eligibility": {
+        "eligible_policy_id": "POL-01",
+        "routine_policy_id_excluded": "POL-04",
+        "insufficient_history_policy_id": "POL-03",
+        "evidence_incomplete_action": "manual_review",
+        "minimum_queue_size": 10,
+        "score_formula": "neural_score + selected_weight * linear_score",
+        "selected_weight": 0.002
+    },
+    "labels_used_for_inference": false
+}

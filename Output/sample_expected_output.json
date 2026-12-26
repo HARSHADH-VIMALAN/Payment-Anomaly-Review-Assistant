@@ -1,0 +1,11 @@
+{
+    "event_id": "EVT-A14-007",
+    "expected_status": "ok",
+    "expected_policy_id": "POL-01",
+    "expected_policy_status": "review",
+    "expected_component_score": 0.9978067834822716,
+    "expected_neighbor_count": 6,
+    "score_tolerance": 1e-09,
+    "minimum_queue_size": 10,
+    "ranking_note": "A single payment cannot form a ranked queue. At least ten eligible records are required."
+}

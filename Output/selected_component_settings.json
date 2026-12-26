@@ -1,0 +1,20 @@
+{
+    "project": "Payment Anomaly Review Assistant",
+    "day": 12,
+    "component": "Neural score plus weighted linear baseline score",
+    "formula": "component_score = neural_score + (weight * linear_score)",
+    "selected_weight": 0.002,
+    "selection_basis": "Development data only",
+    "project_metric": "Precision@10",
+    "known_error_event": "EVT-A08-008",
+    "development_records": 35,
+    "development_queues": 2,
+    "final_test_used": false,
+    "selected_metrics": {
+        "weight": 0.002,
+        "average_precision_at_10": 0.05,
+        "average_false_positives_top10": 9.5,
+        "known_error_rank": 3.0,
+        "best_review_rank": 1.0
+    }
+}

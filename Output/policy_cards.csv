@@ -1,0 +1,25 @@
+evidence_id,policy_id,card_type,policy_text,source_pointer
+POLICY-POL-01,POL-01,Fictional review policy,Review a payment when at least three earlier account events exist and at least two earlier payments occurred within the previous ten minutes.,Output/policy_excerpts.csv#policy_id=POL-01
+POLICY-POL-02,POL-02,Fictional review policy,A large payment amount alone is not enough to mark a payment for review.,Output/policy_excerpts.csv#policy_id=POL-02
+POLICY-POL-03,POL-03,Fictional review policy,"If fewer than three earlier account events exist, return insufficient_history.",Output/policy_excerpts.csv#policy_id=POL-03
+POLICY-POL-04,POL-04,Fictional review policy,"If history is sufficient but the repeated activity rule is not met, mark the payment as routine.",Output/policy_excerpts.csv#policy_id=POL-04
+POLICY-POL-05,POL-05,Fictional review policy,The human review queue must contain no more than ten payments.,Output/policy_excerpts.csv#policy_id=POL-05
+POLICY-POL-06,POL-06,Fictional review policy,The human reviewer makes the final decision.,Output/policy_excerpts.csv#policy_id=POL-06
+POLICY-POL-07,POL-07,Fictional review policy,Check repeated activity within the same account.,Output/policy_excerpts.csv#policy_id=POL-07
+POLICY-POL-08,POL-08,Fictional review policy,Use only payment events available before the current payment.,Output/policy_excerpts.csv#policy_id=POL-08
+POLICY-POL-09,POL-09,Fictional review policy,Use event timestamps to calculate the ten-minute window.,Output/policy_excerpts.csv#policy_id=POL-09
+POLICY-POL-10,POL-10,Fictional review policy,Every payment event must have a unique event ID.,Output/policy_excerpts.csv#policy_id=POL-10
+POLICY-POL-11,POL-11,Fictional review policy,Every mock account must have a stable account ID.,Output/policy_excerpts.csv#policy_id=POL-11
+POLICY-POL-12,POL-12,Fictional review policy,Payment amounts must be stored as numeric values.,Output/policy_excerpts.csv#policy_id=POL-12
+POLICY-POL-13,POL-13,Fictional review policy,Keep the policy ID for tracing the rule used.,Output/policy_excerpts.csv#policy_id=POL-13
+POLICY-POL-14,POL-14,Fictional review policy,Review notes must include the earlier event IDs used as evidence.,Output/policy_excerpts.csv#policy_id=POL-14
+POLICY-POL-15,POL-15,Fictional review policy,Do not assume missing payment history.,Output/policy_excerpts.csv#policy_id=POL-15
+POLICY-POL-16,POL-16,Fictional review policy,Compare payment histories instead of relying only on amounts.,Output/policy_excerpts.csv#policy_id=POL-16
+POLICY-POL-17,POL-17,Fictional review policy,The repeated activity window includes the previous ten minutes.,Output/policy_excerpts.csv#policy_id=POL-17
+POLICY-POL-18,POL-18,Fictional review policy,A review explanation must use recorded payment activity.,Output/policy_excerpts.csv#policy_id=POL-18
+POLICY-POL-19,POL-19,Fictional review policy,Keep insufficient history separate from routine payments.,Output/policy_excerpts.csv#policy_id=POL-19
+POLICY-POL-20,POL-20,Fictional review policy,Precision at ten measures correct review labels in the first ten ranked events.,Output/policy_excerpts.csv#policy_id=POL-20
+POLICY-POL-21,POL-21,Fictional review policy,All payment records in this project are fictional.,Output/policy_excerpts.csv#policy_id=POL-21
+POLICY-POL-22,POL-22,Fictional review policy,Do not use hidden flags or review reasons as model input.,Output/policy_excerpts.csv#policy_id=POL-22
+POLICY-POL-23,POL-23,Fictional review policy,Use chronological blocks for later model evaluation.,Output/policy_excerpts.csv#policy_id=POL-23
+POLICY-POL-24,POL-24,Fictional review policy,Keep the system recommendation separate from the human decision.,Output/policy_excerpts.csv#policy_id=POL-24

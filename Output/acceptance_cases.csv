@@ -1,0 +1,4 @@
+case_id,case_name,amount,prior_event_count,prior_events_in_10_minutes,expected_outcome,observed_outcome,pass,justification,required_history_evidence
+CASE-01,Routine large payment,9500,4,0,routine,routine,True,"History is sufficient, but there are no two earlier payments within ten minutes. Amount alone does not trigger review.",At least three earlier events and their timestamps.
+CASE-02,Repeated activity,450,3,2,review,review,True,Three earlier events exist and two occurred within ten minutes before the current payment.,Three earlier events and two timestamps within the ten-minute window.
+CASE-03,Too little history,9800,2,0,insufficient_history,insufficient_history,True,Only two earlier events are available. The large amount cannot replace missing history.,Count of earlier events for the same account.

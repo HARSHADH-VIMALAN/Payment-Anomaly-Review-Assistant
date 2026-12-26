@@ -1,0 +1,41 @@
+{
+    "project": "Payment Anomaly Review Assistant",
+    "day": 19,
+    "starting_revision": "D18-9d5762f1d846f1f5",
+    "parent_revision": "35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185",
+    "chosen_known_history_case": "EVT-A14-007",
+    "chosen_unseen_account_case": "D17-UNSEEN-PAIR-001",
+    "unseen_account_id": "ACC-UNSEEN-D17-001",
+    "selected_weight": 0.002,
+    "project_metric": "Precision@10",
+    "minimum_queue_size": 10,
+    "dependencies": {
+        "numpy": "2.4.6",
+        "pandas": "3.0.3"
+    },
+    "third_party_imports": [
+        "day14_failure_handling",
+        "numpy",
+        "pandas",
+        "payment_inference_pipeline"
+    ],
+    "license_status": "No licence file was supplied. Distribution permission must be confirmed before external release.",
+    "permitted_inference_fields": [
+        "event_id",
+        "account_id",
+        "event_time",
+        "amount",
+        "chronological_block",
+        "evaluation_block"
+    ],
+    "excluded_inference_fields": [
+        "review_label",
+        "reasons",
+        "hidden_flags",
+        "future_events"
+    ],
+    "commands": [
+        "python -m pip install -r requirements.txt",
+        "python run_payment_review.py sample_input.csv --output assessment.csv"
+    ]
+}

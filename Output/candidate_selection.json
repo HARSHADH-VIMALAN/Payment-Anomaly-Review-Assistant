@@ -1,0 +1,65 @@
+{
+    "project": "Payment Anomaly Review Assistant",
+    "day": 18,
+    "selection_status": "selected_with_development_metric_limitation",
+    "selected_revision": "D18-9d5762f1d846f1f5",
+    "parent_revision": "35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185",
+    "selected_weight": 0.002,
+    "score_reproduction_max_absolute_difference": {
+        "linear_score": 1.1102230246251565e-16,
+        "neural_score": 1.1102230246251565e-16,
+        "component_score": 2.220446049250313e-16
+    },
+    "day17_unseen_account_safeguard_passed": true,
+    "day17_routine_control_excluded": true,
+    "development_comparison": [
+        {
+            "chronological_block": "BLOCK-2",
+            "baseline_candidate_count": 20,
+            "baseline_precision_at_10": 0.1,
+            "day15_candidate_count": 20,
+            "day15_precision_at_10": 0.1,
+            "corrected_eligible_count": 1,
+            "corrected_precision_at_10": NaN,
+            "corrected_metric_status": "not_calculable_queue_below_10"
+        },
+        {
+            "chronological_block": "BLOCK-3",
+            "baseline_candidate_count": 15,
+            "baseline_precision_at_10": 0.0,
+            "day15_candidate_count": 15,
+            "day15_precision_at_10": 0.0,
+            "corrected_eligible_count": 0,
+            "corrected_precision_at_10": NaN,
+            "corrected_metric_status": "not_calculable_queue_below_10"
+        }
+    ],
+    "selection_reason": "Selected the Day 17 policy-aware safety correction. Model scores reproduce the Day 15 reference. Routine and insufficient-history records are excluded. The corrected development queues are below ten eligible records, so corrected Precision@10 is not calculable.",
+    "sealed_test_used_for_selection": false,
+    "policy_rules": {
+        "eligible_policy_id": "POL-01",
+        "routine_policy_id_excluded": "POL-04",
+        "insufficient_history_policy_id": "POL-03",
+        "evidence_incomplete_action": "manual_review",
+        "minimum_queue_size": 10,
+        "score_formula": "neural_score + selected_weight * linear_score",
+        "selected_weight": 0.002
+    },
+    "revision_material": {
+        "parent_revision": "35302e29cb9e3b4a9cc6dce8257e3455a57a607cf0b08ae12a003672fbfd5185",
+        "policy_rules": {
+            "eligible_policy_id": "POL-01",
+            "routine_policy_id_excluded": "POL-04",
+            "insufficient_history_policy_id": "POL-03",
+            "evidence_incomplete_action": "manual_review",
+            "minimum_queue_size": 10,
+            "score_formula": "neural_score + selected_weight * linear_score",
+            "selected_weight": 0.002
+        },
+        "baseline_model_sha256": "e852a652e1ce9ef1efabb00687f9cadfaeaedc84a455830bd1c43e4c60b13405",
+        "neural_model_sha256": "b3ed7c4c1ab7e4d81e52d883aac9def429e18260731ca349229b9224fc3512df",
+        "pipeline_sha256": "ba6328932b8bc48ec914f1e084f1e7557233d7579848c988a3e211b685bffd86",
+        "fallback_sha256": "3d6c6d5c8fb08129532593a8088be7eb6db91e502ba338a03f75fb04445d2608",
+        "policy_module_sha256": "f86ba72c99c76ae187f110b33d696a4757142db6fb957b3474b234a7503793b9"
+    }
+}
