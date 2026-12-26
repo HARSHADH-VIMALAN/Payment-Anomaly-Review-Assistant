@@ -240,10 +240,6 @@ After executing the command, Streamlit will start the application.
 
 Open the local URL displayed in the terminal.
 
-Usually:
-
-http://localhost:8501
-
 The Payment Anomaly Review Assistant dashboard will open in your browser.
 
 STEP 7: USE THE APPLICATION
